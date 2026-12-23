@@ -1,4 +1,4 @@
-# Customer Management Dashboard
+# Simple Customer Management Dashboard
 
 A modular Windows Forms application for managing customer records through a simple and structured desktop interface.
 
